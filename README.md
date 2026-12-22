@@ -3,6 +3,7 @@
 Redo of CA3 with the UR5e arm from MuJoCo Menagerie, recorded from an empty Unity project to the final IK tracking demo.
 
 - **Recording:** [media/ca3_redo_recording.mp4](media/ca3_redo_recording.mp4)
+- **Reflection:** [REFLECTION.md](REFLECTION.md)
 - **Scripts:** `Assets/CA3/`
 - **Unity:** 6000.3.24f1, MuJoCo plugin 3.17.0
 
